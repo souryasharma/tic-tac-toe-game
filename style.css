@@ -49,3 +49,14 @@ color: white;
     color: #000000;         
     background-color: #ccc; 
     opacity: 1;            }
+    
+
+    #msg{
+      color:crimson;
+      font-size: 7vmin;
+    }
+    .msg-container{
+      height: 10vmin;
+      display:none;
+
+    }
